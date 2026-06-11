@@ -34,6 +34,9 @@ outputs/
 # Reports
 实验报告.md
 
+# Screenshots (local report use only)
+assets/
+
 # OS
 .DS_Store
 Thumbs.db
