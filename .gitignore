@@ -1,0 +1,39 @@
+# Data
+data/
+!data/.gitkeep
+
+# Checkpoints
+checkpoints/
+!checkpoints/.gitkeep
+
+# Logs
+logs/
+!logs/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Model outputs
+outputs/
+
+# Reports
+实验报告.md
+
+# OS
+.DS_Store
+Thumbs.db
